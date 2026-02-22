@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# eCommerce API Showcase (Front-end)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una aplicación Dashboard desarrollada con **React**, **TypeScript** y **Material UI (MUI)** para demostrar la funcionalidad de una **eCommerce API REST** desarrollada en Java (Spring Boot + JPA).
 
-Currently, two official plugins are available:
+## 🚀 Tecnologías Principales
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Frontend**: React 18
+- **Lenguaje**: TypeScript
+- **Estética/UI**: Material UI (MUI) v6
+- **Build Tool**: Vite
+- **Iconografía**: MUI Icons
 
-## React Compiler
+## ✨ Características Principales
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Dashboard Interactivo**: Resumen de las entidades principales (Productos, Clientes, Facturas, Órdenes).
+- **Detalles de API**: Modal técnico (`ApiDetailsModal`) que muestra el endpoint específico y la estructura del objeto (basada en el backend Java) para cada sección.
+- **Visualización de Datos**: Tablas profesionales para el listado de clientes, productos y facturas.
+- **Diseño Full-Width**: Interfaz moderna que ocupa el 100% de la pantalla para una mejor experiencia de usuario.
+- **Tipado Estricto**: Uso integral de interfaces TypeScript alineadas con los modelos del backend.
 
-## Expanding the ESLint configuration
+## 🛠️ Instalación y Uso
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. **Clonar el repositorio**:
+   ```bash
+   git clone https://github.com/PabloC-Chiavarino/react-ts-mui-eCommAPIShowcase.git
+   ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+2. **Instalar dependencias**:
+   ```bash
+   npm install
+   ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+3. **Ejecutar en modo desarrollo**:
+   ```bash
+   npm run dev
+   ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+4. **Variables de Entorno**:
+   Asegúrate de configurar la variable `VITE_API_BASE_URL` en tu archivo `.env` para apuntar a la API de Java correspondiente.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📁 Estructura del Proyecto
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- `src/api`: Cliente de API y definiciones de tipos (`types.ts`).
+- `src/components`: Componentes reutilizables como el Sidebar, TopBar y ApiDetailsModal.
+- `src/pages`: Vistas principales de la aplicación.
+- `src/router`: Configuración de rutas modular.
+- `src/theme.ts`: Personalización del tema de Material UI.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Desarrollado como Showcase para demostración de funcionalidades de API REST.*

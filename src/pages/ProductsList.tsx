@@ -38,14 +38,18 @@ const ProductsList: React.FC = () => {
 
     if (loading) {
         return (
-            <Box sx={{ display: 'flex', justifyContent: 'center', mt: 10 }}>
-                <CircularProgress />
+            <Box>
+                <CircularProgress thickness={5} />
             </Box>
         );
     }
 
     if (error) {
-        return <Alert severity="error">{error}</Alert>;
+        return (
+            <Box>
+                <Alert severity="error">{error}</Alert>;
+            </Box>
+        )
     }
 
     return (

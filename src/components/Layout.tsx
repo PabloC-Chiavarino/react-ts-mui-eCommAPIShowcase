@@ -67,7 +67,7 @@ const Layout: React.FC<Props> = ({ children }) => {
                     minHeight: 'calc(100vh - 64px)'
                 }}
             >
-                <Box sx={{ width: '100%', height: '100%' }}>
+                <Box sx={{ width: '100%', height: '100%', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
                     {children}
                 </Box>
             </Box>
